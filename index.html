@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>javascript</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>   
+    <div class="container">
+        <h1>Student Registration Form</h1>
+        <p id="successMsg"></p>
+        <form id="studentForm" onsubmit="registerStudent(); return false;"> 
+            <label>Registration date: <input type="date" id="regdate" required></label>
+            <label>first name: <input type="text" id="firstName" required></label> 
+            <label>last name: <input type="text" id="lastName" required></label> 
+            <label>sex:
+                <select id="sex" required>
+                <option value="">select</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                </select>
+            </label>
+            <label>date of birth: <input type="date" id="dob" required></label>
+            <label>place of birth: <input type="text" id="pob" required></label>
+            <label>mother name: <input type="text" id="motherName" required></label> 
+            <label>fathers Name: <input type="text" id="fatherName" required></label>
+            <label>contact: <input type="tel" id="contact" required></label> 
+            <label>photo: <input type="file" id="photo" accept="image/*" required></label> 
+            <button type="submit">Register</button>   
+        </form>
+    </div>
+    
+
+<script src="app.js"></script>
+
+</body>
+</html>

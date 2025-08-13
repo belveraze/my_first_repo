@@ -1,0 +1,50 @@
+body{
+    background-color: white;
+    font-family: sans-serif;
+    color: black;
+    padding: 0;
+    margin: 0;
+}
+.container{
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 20px;
+    border: 2px solid blue;
+    background-color: #f0f8ff;
+
+}
+h1{
+    text-align: center;
+    color: blue;
+}
+form label{
+    display: block;
+    margin-top: 10px;
+
+
+}
+input, select, button{
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    margin-top:4px ;
+    border-radius: 5px;
+
+}
+button{
+    background-color: blue;
+    color: white;
+    border: none;
+    margin-top: 15px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: darkblue;
+
+}
+#success{
+    color:green;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 10px;
+}
